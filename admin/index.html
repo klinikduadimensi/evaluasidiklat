@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin · Evaluasi Diklat Dua Dimensi</title>
+  <meta name="description" content="Dashboard admin evaluasi Diklat Dua Dimensi.">
+  <meta property="og:title" content="Admin · Evaluasi Diklat Dua Dimensi">
+  <meta property="og:description" content="Dashboard admin evaluasi Diklat Dua Dimensi.">
+  <meta property="og:image" content="https://ik.imagekit.io/li9hqieps/LOGO%20DD.png">
+  <meta property="og:url" content="https://evaluasidiklat.duadimensi.my.id/admin/">
+  <meta name="theme-color" content="#0e58a6">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="https://ucarecdn.com/e9a7657b-e51e-4c43-a0bb-ee085ad4ca22/favicon.ico">
+  <style>
+    html, body { margin: 0; height: 100%; background: #f3f6f9; }
+    iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+    .loader { position: fixed; inset: 0; display: grid; place-items: center; font-family: system-ui, sans-serif; color: #718096; font-size: 14px; }
+    .loader div { width: 36px; height: 36px; border: 4px solid #e7eff7; border-top-color: #0e58a6; border-radius: 50%; animation: s 1s linear infinite; margin: 0 auto 12px; }
+    @keyframes s { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div class="loader" id="loader"><span><div></div>Memuat...</span></div>
+  <iframe id="app" title="Admin · Evaluasi Diklat Dua Dimensi" allow="clipboard-write"></iframe>
+  <script>
+    // Ganti dengan URL /exec hasil deploy Web App
+    const GAS_URL = 'https://script.google.com/macros/s/AKfycbyp5Mgumn3_AsCGw275az2zQbNc3OP3ExphR-41mxjsSy7AjFjbm6b6gPdVRTWM_8ku/exec';
+    const f = document.getElementById('app');
+    f.addEventListener('load', () => document.getElementById('loader').remove());
+    f.src = GAS_URL + '?page=admin';
+  </script>
+</body>
+</html>
